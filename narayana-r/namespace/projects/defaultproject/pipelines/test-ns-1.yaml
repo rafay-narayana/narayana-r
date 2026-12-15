@@ -1,0 +1,41 @@
+apiVersion: gitops.k8smgmt.io/v3
+kind: Pipeline
+metadata:
+  name: test-ns-1
+  project: defaultproject
+spec:
+  active: true
+  stages:
+  - config:
+      committerEmail: narayana.reddy@rafay.co
+      destinationRepo: {}
+      gitToSystemSync: true
+      includedResources:
+      - name: Addon
+      - name: AddonOverride
+      - name: AgentPool
+      - name: Blueprint
+      - name: Cluster
+      - name: ClusterNetworkPolicy
+      - name: ClusterNetworkPolicyRule
+      - name: Override
+      - name: CostProfile
+      - name: ConfigContext
+      - name: Environment
+      - name: EnvironmentTemplate
+      - name: Namespace
+      - name: Pipeline
+      - name: ResourceTemplate
+      - name: Resource
+      - name: WorkflowHandler
+      - name: Workload
+      - name: WorkloadTemplate
+      sourceAsDestination: true
+      sourceRepo:
+        path:
+          name: narayana-r/namespace
+        repository: test-ns
+        revision: main
+      systemToGitSync: true
+    name: test-ns-1
+    type: SystemSync
