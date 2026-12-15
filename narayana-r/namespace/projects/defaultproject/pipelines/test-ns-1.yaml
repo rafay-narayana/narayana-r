@@ -40,6 +40,9 @@ spec:
       - name: NetworkPolicyProfile
       - name: EKSPodIdentity
       - name: NamespaceNetworkPolicyRule
+      - name: SecretSealer
+      - name: SecretProviderClass
+      - name: SecretStore
       sourceAsDestination: true
       sourceRepo:
         path:
