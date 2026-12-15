@@ -45,6 +45,7 @@ spec:
       - name: SecretStore
       - name: Catalog
       - name: Repository
+      - name: InfraProvisioner
       sourceAsDestination: true
       sourceRepo:
         path:
