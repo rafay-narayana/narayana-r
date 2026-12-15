@@ -30,6 +30,16 @@ spec:
       - name: WorkflowHandler
       - name: Workload
       - name: WorkloadTemplate
+      - name: Agent
+      - name: FleetPlan
+      - name: NamespaceNetworkPolicy
+      - name: OPAConstraint
+      - name: OPAPolicy
+      - name: OPAConstraintTemplate
+      - name: OPAProfile
+      - name: NetworkPolicyProfile
+      - name: EKSPodIdentity
+      - name: NamespaceNetworkPolicyRule
       sourceAsDestination: true
       sourceRepo:
         path:
