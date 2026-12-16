@@ -21,3 +21,13 @@ spec:
       systemToGitSync: true
     name: test-ns-2
     type: SystemSync
+  triggers:
+  - config:
+      repo:
+        paths:
+        - name: narayana-r/ns
+        provider: Github
+        repository: test-ns
+        revision: cretae-ns
+    name: test-ns-2
+    type: Webhook
