@@ -9,8 +9,6 @@ spec:
   - config:
       committerEmail: narayana.reddy@rafay.co
       destinationRepo: {}
-      excludedResources:
-      - name: InfraProvisioner
       gitToSystemSync: true
       includedResources:
       - name: '*'
