@@ -13,4 +13,8 @@ spec:
   options: {}
   secret:
     name: file://artifacts/test-ns/sealed-secret.yaml
+  sharing:
+    enabled: true
+    projects:
+    - name: '*'
   type: Git
