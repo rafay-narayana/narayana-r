@@ -4,6 +4,7 @@ metadata:
   name: test-ns-2
   project: nr
 spec:
+  active: true
   stages:
   - config:
       committerEmail: narayana.reddy@rafay.co
