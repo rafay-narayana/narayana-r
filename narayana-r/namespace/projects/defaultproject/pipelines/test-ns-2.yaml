@@ -1,0 +1,6 @@
+apiVersion: gitops.k8smgmt.io/v3
+kind: Pipeline
+metadata:
+  name: test-ns-2
+  project: defaultproject
+spec: {}
