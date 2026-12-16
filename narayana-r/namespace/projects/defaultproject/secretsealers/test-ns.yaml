@@ -4,5 +4,9 @@ metadata:
   name: test-ns
   project: defaultproject
 spec:
+  sharing:
+    enabled: true
+    projects:
+    - name: '*'
   type: KubeSeal
   version: v-1

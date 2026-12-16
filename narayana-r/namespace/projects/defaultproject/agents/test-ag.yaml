@@ -5,5 +5,9 @@ metadata:
   project: defaultproject
 spec:
   active: true
+  sharing:
+    enabled: true
+    projects:
+    - name: '*'
   type: Docker
   version: r4.3.1
