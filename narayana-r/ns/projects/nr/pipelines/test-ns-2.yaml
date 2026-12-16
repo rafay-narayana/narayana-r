@@ -1,0 +1,22 @@
+apiVersion: gitops.k8smgmt.io/v3
+kind: Pipeline
+metadata:
+  name: test-ns-2
+  project: nr
+spec:
+  stages:
+  - config:
+      committerEmail: narayana.reddy@rafay.co
+      destinationRepo: {}
+      gitToSystemSync: true
+      includedResources:
+      - name: '*'
+      sourceAsDestination: true
+      sourceRepo:
+        path:
+          name: narayana-r/ns
+        repository: test-ns
+        revision: cretae-ns
+      systemToGitSync: true
+    name: test-ns-2
+    type: SystemSync
