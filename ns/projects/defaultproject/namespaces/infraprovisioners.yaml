@@ -3,4 +3,6 @@ kind: Namespace
 metadata:
   name: infraprovisioners
   project: defaultproject
-spec: {}
+spec:
+  namespaceMeshPolicyParams: {}
+  resourceQuotas: {}
