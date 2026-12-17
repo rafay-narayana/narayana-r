@@ -18,6 +18,8 @@ spec:
       version: v1.14.7-eksbuild.44
     - name: kube-proxy
       version: v1.37.0-eksbuild.48
+    - name: aws-ebs-csi-driver
+      version: latest
     addonsConfig: {}
     autoModeConfig: {}
     autoZonalShiftConfig: {}

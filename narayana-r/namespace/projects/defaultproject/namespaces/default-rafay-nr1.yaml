@@ -3,4 +3,5 @@ kind: Namespace
 metadata:
   name: default-rafay-nr1
   project: defaultproject
-spec: {}
+spec:
+  resourceQuotas: {}
