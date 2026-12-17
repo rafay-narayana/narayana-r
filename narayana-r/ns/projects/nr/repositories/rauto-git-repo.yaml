@@ -1,0 +1,14 @@
+apiVersion: integrations.k8smgmt.io/v3
+kind: Repository
+metadata:
+  name: rauto-git-repo
+  project: nr
+spec:
+  credentials:
+    password: sealed://credentials.password
+    username: automation-rafay
+  endpoint: https://github.com/RafaySystems/qa-automation-applications
+  options: {}
+  secret:
+    name: file://artifacts/rauto-git-repo/sealed-secret.yaml
+  type: Git
