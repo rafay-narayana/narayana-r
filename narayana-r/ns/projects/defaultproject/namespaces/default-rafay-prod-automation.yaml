@@ -1,0 +1,14 @@
+apiVersion: infra.k8smgmt.io/v3
+kind: Namespace
+metadata:
+  name: default-rafay-prod-automation
+  project: defaultproject
+spec:
+  limitRange: {}
+  placement:
+    labels:
+    - key: rafay.dev/clusterName
+      value: automation-boot-eks-5706
+    - key: rafay.dev/clusterName
+      value: automation-boot-eks-2784
+  resourceQuotas: {}
