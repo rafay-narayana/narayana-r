@@ -1,0 +1,75 @@
+apiVersion: infra.k8smgmt.io/v3
+kind: Cluster
+metadata:
+  name: automation-boot-eks-9178
+  project: defaultproject
+spec:
+  blueprintConfig:
+    name: default
+  cloudCredentials: rauto_899795258
+  config:
+    accessConfig:
+      authenticationMode: CONFIG_MAP
+      bootstrapClusterCreatorAdminPermissions: true
+    addons:
+    - name: vpc-cni
+      version: v1.23.4-eksbuild.1
+    - name: coredns
+      version: v1.14.7-eksbuild.44
+    - name: kube-proxy
+      version: v1.37.0-eksbuild.48
+    addonsConfig: {}
+    autoModeConfig: {}
+    autoZonalShiftConfig: {}
+    deleteProtection:
+      enabled: false
+    metadata:
+      name: automation-boot-eks-9178
+      region: us-east-1
+      tags:
+        DeleteBefore: "2026-12-17T12:24:18Z"
+        build_num: dev-master-613
+        creation_time: "2026-12-17T04:24:18Z"
+        email: automation-user@rafay.co
+        env: automation
+        rauto_launch_timestamp: "1797481458"
+        squad: dev
+      version: "1.37"
+    network:
+      cni:
+        name: aws-cni
+    nodeGroups:
+    - amiFamily: AmazonLinux2023
+      desiredCapacity: 2
+      iam:
+        withAddonPolicies:
+          autoScaler: true
+          imageBuilder: true
+      instanceType: t3.xlarge
+      maxSize: 2
+      minSize: 2
+      name: automation-ng-9178
+      privateNetworking: true
+      version: "1.37"
+      volumeSize: 80
+      volumeType: gp2
+    vpc:
+      clusterEndpoints:
+        privateAccess: true
+        publicAccess: false
+      nat:
+        gateway: Single
+      subnets:
+        private:
+          subnet-06114706579ea10c0:
+            id: subnet-06114706579ea10c0
+          subnet-0c93348944b797969:
+            id: subnet-0c93348944b797969
+        public:
+          subnet-00afb1bd23c788794:
+            id: subnet-00afb1bd23c788794
+          subnet-097e192276767658d:
+            id: subnet-097e192276767658d
+    zonalShiftConfig: {}
+  proxyConfig: {}
+  type: aws-eks
