@@ -4,6 +4,7 @@ metadata:
   name: test-ns-p1
   project: defaultproject
 spec:
+  active: true
   stages:
   - config:
       committerEmail: narayana.reddy@rafay.co
