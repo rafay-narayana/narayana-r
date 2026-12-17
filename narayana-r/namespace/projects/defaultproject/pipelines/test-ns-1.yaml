@@ -59,9 +59,9 @@ spec:
   - config:
       repo:
         paths:
-        - name: narayana-r/ns
+        - name: narayana-r/namespace
         provider: Github
         repository: test-ns
-        revision: cretae-ns
+        revision: main
     name: test-ns-1
     type: Webhook
