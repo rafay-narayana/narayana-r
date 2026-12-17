@@ -20,3 +20,13 @@ spec:
       systemToGitSync: true
     name: test-ns-p1
     type: SystemSync
+  triggers:
+  - config:
+      repo:
+        paths:
+        - name: ns
+        provider: Github
+        repository: test-ns
+        revision: test-pipeline
+    name: test-ns-p1
+    type: Webhook
