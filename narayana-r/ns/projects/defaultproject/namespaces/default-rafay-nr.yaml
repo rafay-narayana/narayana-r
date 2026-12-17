@@ -9,7 +9,7 @@ spec:
   placement:
     labels:
     - key: rafay.dev/clusterName
-      value: automation-boot-eks-9178
+      value: automation-boot-eks-5706
     - key: rafay.dev/clusterName
-      value: automation-boot-eks-5891
+      value: automation-boot-eks-2784
   resourceQuotas: {}
