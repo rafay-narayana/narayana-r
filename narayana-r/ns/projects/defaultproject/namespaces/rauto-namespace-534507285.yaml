@@ -1,7 +1,7 @@
 apiVersion: infra.k8smgmt.io/v3
 kind: Namespace
 metadata:
-  name: rauto-namespace-244057544
+  name: rauto-namespace-534507285
   project: defaultproject
 spec:
   limitRange: {}
@@ -9,4 +9,6 @@ spec:
     labels:
     - key: rafay.dev/clusterName
       value: automation-boot-eks-5706
+    - key: rafay.dev/clusterName
+      value: automation-boot-eks-2784
   resourceQuotas: {}
