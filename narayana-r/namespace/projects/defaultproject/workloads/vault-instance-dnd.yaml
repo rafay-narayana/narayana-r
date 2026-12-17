@@ -1,0 +1,17 @@
+apiVersion: apps.k8smgmt.io/v3
+kind: Workload
+metadata:
+  name: vault-instance-dnd
+  project: defaultproject
+spec:
+  artifact:
+    artifact:
+      chartPath:
+        name: file://artifacts/vault-instance-dnd/vault-0.19.0.tgz
+      valuesPaths:
+      - name: file://artifacts/vault-instance-dnd/values-vault-stage.yaml
+    type: Helm
+  namespace: default-rafay-nr
+  placement:
+    selector: rafay.dev/clusterName in (automation-boot-eks-9178,automation-boot-eks-5891)
+  version: vault-instance-dnd-v1-202612170500470000
