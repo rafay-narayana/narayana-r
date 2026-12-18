@@ -1,0 +1,14 @@
+apiVersion: cost.k8smgmt.io/v3
+kind: CostProfile
+metadata:
+  name: test-cost-aws
+  project: narayana
+spec:
+  installationParams:
+    aws:
+      awsCredentials:
+        cloudCredentialsName: nr-aws
+      curIntegration: {}
+      spotIntegration: {}
+  providerType: aws
+  version: v1.0

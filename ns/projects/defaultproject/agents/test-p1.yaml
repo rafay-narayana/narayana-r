@@ -1,9 +1,0 @@
-apiVersion: gitops.k8smgmt.io/v3
-kind: Agent
-metadata:
-  name: test-p1
-  project: defaultproject
-spec:
-  active: true
-  type: Docker
-  version: r4.3.1

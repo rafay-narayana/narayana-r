@@ -1,0 +1,12 @@
+apiVersion: cost.k8smgmt.io/v3
+kind: CostProfile
+metadata:
+  name: test-cost-azure
+  project: narayana
+spec:
+  installationParams:
+    azure:
+      customPricing:
+        cloudCredentialsName: nr-azure
+  providerType: azure
+  version: v1.0

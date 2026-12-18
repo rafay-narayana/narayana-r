@@ -1,0 +1,16 @@
+apiVersion: integrations.k8smgmt.io/v3
+kind: Repository
+metadata:
+  name: test-ns-g
+  project: narayana
+spec:
+  agents:
+  - name: test-ns-1
+  credentials:
+    password: sealed://credentials.password
+    username: rafay-narayana
+  endpoint: https://github.com/rafay-narayana/narayana-r.git
+  options: {}
+  secret:
+    name: file://artifacts/test-ns-g/sealed-secret.yaml
+  type: Git

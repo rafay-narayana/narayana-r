@@ -1,0 +1,11 @@
+apiVersion: gitops.k8smgmt.io/v3
+kind: Agent
+metadata:
+  name: test-ns3
+  project: narayana
+spec:
+  active: true
+  cluster:
+    name: narayana-test-1
+  type: Cluster
+  version: r4.3.1

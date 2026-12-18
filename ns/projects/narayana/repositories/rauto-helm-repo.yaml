@@ -1,0 +1,14 @@
+apiVersion: integrations.k8smgmt.io/v3
+kind: Repository
+metadata:
+  name: rauto-helm-repo
+  project: narayana
+spec:
+  credentials:
+    password: sealed://credentials.password
+    username: admin
+  endpoint: https://helm.github.io/examples
+  options: {}
+  secret:
+    name: file://artifacts/rauto-helm-repo/sealed-secret.yaml
+  type: Helm

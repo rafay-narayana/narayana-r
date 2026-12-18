@@ -1,0 +1,9 @@
+apiVersion: gitops.k8smgmt.io/v3
+kind: Agent
+metadata:
+  name: test-ns-1
+  project: narayana
+spec:
+  active: true
+  type: Docker
+  version: r4.3.1
